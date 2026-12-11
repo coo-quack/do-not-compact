@@ -46,7 +46,7 @@ jobs:
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "26.14.0"
+          node-version: "26.15.0"
           registry-url: "https://registry.npmjs.org"
 
       # Trusted publishing (OIDC): npm exchanges the job's id-token for a short-lived publish token, so no NPM_TOKEN is needed. Provenance is attached automatically.
