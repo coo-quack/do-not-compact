@@ -1,3 +1,12 @@
+## v1.1.8 (2026-12-29)
+
+### Maintenance
+
+- Publish with Node.js 26.15.1 (#86, #88, #89)
+- Update actions/create-github-app-token to v3.5.0 (#83, #90) and actions/setup-node to v7.2.0 (#87)
+
+The hooks have not changed since 1.1.0.
+
 ## v1.1.7 (2026-11-20)
 
 ### Maintenance
